@@ -1624,18 +1624,18 @@
       "duration_hrs": 35.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.106587"
+    },
+    {
+      "price": 73474.0,
+      "airline": "G9",
+      "departure_date": "2027-01-01",
+      "link": "",
+      "duration_hrs": 35.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:22.567523"
     }
   ],
   "BOM-LHR": [
-    {
-      "price": 65943.0,
-      "airline": "AI",
-      "departure_date": "2026-12-17",
-      "link": "",
-      "duration_hrs": 22.2,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:09.265278"
-    },
     {
       "price": 73554.0,
       "airline": "6E",
@@ -3426,18 +3426,18 @@
       "duration_hrs": 39.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.763818"
+    },
+    {
+      "price": 69172.0,
+      "airline": "J2",
+      "departure_date": "2026-12-31",
+      "link": "",
+      "duration_hrs": 39.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:22.392347"
     }
   ],
   "BOM-CDG": [
-    {
-      "price": 43309.0,
-      "airline": "KU",
-      "departure_date": "2027-02-11",
-      "link": "",
-      "duration_hrs": 27.8,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:08.974426"
-    },
     {
       "price": 43309.0,
       "airline": "KU",
@@ -5228,18 +5228,18 @@
       "duration_hrs": 35.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.204505"
+    },
+    {
+      "price": 72234.0,
+      "airline": "AI",
+      "departure_date": "2027-01-06",
+      "link": "",
+      "duration_hrs": 35.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.135237"
     }
   ],
   "BOM-IST": [
-    {
-      "price": 36764.0,
-      "airline": "KU",
-      "departure_date": "2026-12-24",
-      "link": "",
-      "duration_hrs": 31.0,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:08.646472"
-    },
     {
       "price": 36764.0,
       "airline": "KU",
@@ -7030,18 +7030,18 @@
       "duration_hrs": 40.9,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.294444"
+    },
+    {
+      "price": 36637.0,
+      "airline": "KU",
+      "departure_date": "2027-01-28",
+      "link": "",
+      "duration_hrs": 40.9,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.693297"
     }
   ],
   "BOM-SIN": [
-    {
-      "price": 31059.0,
-      "airline": "AI",
-      "departure_date": "2027-01-21",
-      "link": "",
-      "duration_hrs": 24.2,
-      "stops": 0,
-      "checked_at": "2026-12-16T14:01:24.668075"
-    },
     {
       "price": 31059.0,
       "airline": "AI",
@@ -8832,18 +8832,18 @@
       "duration_hrs": 25.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:24.644347"
+    },
+    {
+      "price": 31163.0,
+      "airline": "AI",
+      "departure_date": "2027-01-23",
+      "link": "",
+      "duration_hrs": 25.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:25.282146"
     }
   ],
   "BOM-YYZ": [
-    {
-      "price": 126769.0,
-      "airline": "AC",
-      "departure_date": "2027-01-09",
-      "link": "",
-      "duration_hrs": 62.0,
-      "stops": 0,
-      "checked_at": "2026-12-15T16:30:29.231788"
-    },
     {
       "price": 126769.0,
       "airline": "AC",
@@ -10634,18 +10634,18 @@
       "duration_hrs": 47.9,
       "stops": 0,
       "checked_at": "2026-12-24T07:09:53.541300"
+    },
+    {
+      "price": 89547.0,
+      "airline": "AI",
+      "departure_date": "2027-05-11",
+      "link": "",
+      "duration_hrs": 47.9,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:24.527183"
     }
   ],
   "BOM-MNL": [
-    {
-      "price": 33957.0,
-      "airline": "VN",
-      "departure_date": "2026-12-23",
-      "link": "",
-      "duration_hrs": 45.2,
-      "stops": 0,
-      "checked_at": "2026-12-13T14:01:39.778500"
-    },
     {
       "price": 33957.0,
       "airline": "VN",
@@ -12436,6 +12436,15 @@
       "duration_hrs": 14.2,
       "stops": 0,
       "checked_at": "2026-12-24T04:01:25.756024"
+    },
+    {
+      "price": 33497.0,
+      "airline": "PR",
+      "departure_date": "2027-01-08",
+      "link": "",
+      "duration_hrs": 14.2,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:26.021907"
     }
   ],
   "BOM-CGK": [
@@ -14248,15 +14257,6 @@
       "link": "",
       "duration_hrs": 48.2,
       "stops": 0,
-      "checked_at": "2026-12-10T17:01:47.361742"
-    },
-    {
-      "price": 33468.0,
-      "airline": "QP",
-      "departure_date": "2026-12-12",
-      "link": "",
-      "duration_hrs": 48.2,
-      "stops": 0,
       "checked_at": "2026-12-10T18:01:23.184264"
     },
     {
@@ -16040,18 +16040,18 @@
       "duration_hrs": 22.6,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:25.416371"
+    },
+    {
+      "price": 30682.0,
+      "airline": "VJ",
+      "departure_date": "2027-01-24",
+      "link": "",
+      "duration_hrs": 22.6,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:25.371050"
     }
   ],
   "BOM-BKK": [
-    {
-      "price": 30180.0,
-      "airline": "6E",
-      "departure_date": "2026-12-27",
-      "link": "",
-      "duration_hrs": 9.2,
-      "stops": 0,
-      "checked_at": "2026-12-16T15:01:23.474783"
-    },
     {
       "price": 30180.0,
       "airline": "6E",
@@ -17842,18 +17842,18 @@
       "duration_hrs": 9.7,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:24.516135"
+    },
+    {
+      "price": 37405.0,
+      "airline": "AI",
+      "departure_date": "2026-12-27",
+      "link": "",
+      "duration_hrs": 9.7,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:25.103906"
     }
   ],
   "BOM-HKT": [
-    {
-      "price": 34654.0,
-      "airline": "VZ",
-      "departure_date": "2026-12-12",
-      "link": "",
-      "duration_hrs": 32.8,
-      "stops": 0,
-      "checked_at": "2026-12-10T16:01:48.877266"
-    },
     {
       "price": 34658.0,
       "airline": "VZ",
@@ -19644,6 +19644,15 @@
       "duration_hrs": 9.5,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:24.854291"
+    },
+    {
+      "price": 67627.0,
+      "airline": "QP",
+      "departure_date": "2026-12-27",
+      "link": "",
+      "duration_hrs": 45.1,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:25.201159"
     }
   ],
   "BOM-NRT": [
@@ -22494,15 +22503,6 @@
       "link": "",
       "duration_hrs": 41.2,
       "stops": 0,
-      "checked_at": "2026-12-13T13:01:22.035382"
-    },
-    {
-      "price": 55843.0,
-      "airline": "GF",
-      "departure_date": "2027-04-12",
-      "link": "",
-      "duration_hrs": 41.2,
-      "stops": 0,
       "checked_at": "2026-12-13T14:01:32.789279"
     },
     {
@@ -24286,18 +24286,18 @@
       "duration_hrs": 45.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.843107"
+    },
+    {
+      "price": 46045.0,
+      "airline": "RJ",
+      "departure_date": "2027-02-09",
+      "link": "",
+      "duration_hrs": 45.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.210002"
     }
   ],
   "BOM-JFK": [
-    {
-      "price": 110915.0,
-      "airline": "EY",
-      "departure_date": "2026-12-21",
-      "link": "",
-      "duration_hrs": 48.0,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:09.075092"
-    },
     {
       "price": 110915.0,
       "airline": "EY",
@@ -26088,6 +26088,15 @@
       "duration_hrs": 76.4,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.262260"
+    },
+    {
+      "price": 169131.0,
+      "airline": "6E",
+      "departure_date": "2027-01-01",
+      "link": "",
+      "duration_hrs": 76.4,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:20.575176"
     }
   ],
   "BOM-ORD": [
@@ -29612,15 +29621,6 @@
       "link": "",
       "duration_hrs": 30.8,
       "stops": 0,
-      "checked_at": "2026-12-15T13:01:19.325205"
-    },
-    {
-      "price": 37503.0,
-      "airline": "AI",
-      "departure_date": "2026-12-18",
-      "link": "",
-      "duration_hrs": 30.8,
-      "stops": 0,
       "checked_at": "2026-12-15T14:01:22.727660"
     },
     {
@@ -31404,18 +31404,18 @@
       "duration_hrs": 17.5,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:24.239220"
+    },
+    {
+      "price": 38926.0,
+      "airline": "OD",
+      "departure_date": "2026-12-25",
+      "link": "",
+      "duration_hrs": 17.5,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:25.905063"
     }
   ],
   "BOM-HKG": [
-    {
-      "price": 53653.0,
-      "airline": "AI",
-      "departure_date": "2026-12-16",
-      "link": "",
-      "duration_hrs": 28.2,
-      "stops": 0,
-      "checked_at": "2026-12-12T23:01:16.196302"
-    },
     {
       "price": 53653.0,
       "airline": "AI",
@@ -33206,6 +33206,15 @@
       "duration_hrs": 42.5,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:24.369378"
+    },
+    {
+      "price": 42359.0,
+      "airline": "6E",
+      "departure_date": "2027-01-06",
+      "link": "",
+      "duration_hrs": 42.5,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:25.024180"
     }
   ],
   "MAA-CMB": [
@@ -33884,15 +33893,6 @@
     }
   ],
   "BOM-FRA#TP-RT": [
-    {
-      "price": 66078.0,
-      "airline": "GF",
-      "departure_date": "2026-12-07",
-      "link": "",
-      "duration_hrs": 58.0,
-      "stops": 0,
-      "checked_at": "2026-12-03T03:01:27.424637"
-    },
     {
       "price": 66078.0,
       "airline": "GF",
@@ -35683,6 +35683,15 @@
       "duration_hrs": 45.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.578839"
+    },
+    {
+      "price": 46045.0,
+      "airline": "RJ",
+      "departure_date": "2027-02-09",
+      "link": "",
+      "duration_hrs": 45.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.536778"
     }
   ],
   "BOM-FCO#TP-RT": [
@@ -37179,18 +37188,18 @@
       "duration_hrs": 35.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.873616"
+    },
+    {
+      "price": 73474.0,
+      "airline": "G9",
+      "departure_date": "2027-01-01",
+      "link": "",
+      "duration_hrs": 35.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:22.874296"
     }
   ],
   "BOM-JFK#TP-RT": [
-    {
-      "price": 110915.0,
-      "airline": "EY",
-      "departure_date": "2026-12-21",
-      "link": "",
-      "duration_hrs": 48.0,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:10.199010"
-    },
     {
       "price": 110915.0,
       "airline": "EY",
@@ -38981,18 +38990,18 @@
       "duration_hrs": 76.4,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.746139"
+    },
+    {
+      "price": 169131.0,
+      "airline": "6E",
+      "departure_date": "2027-01-01",
+      "link": "",
+      "duration_hrs": 76.4,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:20.673591"
     }
   ],
   "BOM-LHR#TP-RT": [
-    {
-      "price": 95661.0,
-      "airline": "AI",
-      "departure_date": "2026-12-18",
-      "link": "",
-      "duration_hrs": 76.8,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:10.403565"
-    },
     {
       "price": 95661.0,
       "airline": "AI",
@@ -40783,18 +40792,18 @@
       "duration_hrs": 43.5,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:22.255679"
+    },
+    {
+      "price": 84780.0,
+      "airline": "QP",
+      "departure_date": "2027-01-03",
+      "link": "",
+      "duration_hrs": 43.5,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:22.794217"
     }
   ],
   "BOM-CDG#TP-RT": [
-    {
-      "price": 43309.0,
-      "airline": "KU",
-      "departure_date": "2027-02-11",
-      "link": "",
-      "duration_hrs": 27.8,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:10.099918"
-    },
     {
       "price": 43309.0,
       "airline": "KU",
@@ -42585,18 +42594,18 @@
       "duration_hrs": 35.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.961985"
+    },
+    {
+      "price": 72234.0,
+      "airline": "AI",
+      "departure_date": "2027-01-06",
+      "link": "",
+      "duration_hrs": 35.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.341376"
     }
   ],
   "BOM-IST#TP-RT": [
-    {
-      "price": 55630.0,
-      "airline": "6E",
-      "departure_date": "2026-12-23",
-      "link": "",
-      "duration_hrs": 21.4,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:09.644062"
-    },
     {
       "price": 55630.0,
       "airline": "6E",
@@ -44387,18 +44396,18 @@
       "duration_hrs": 32.0,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:22.049301"
+    },
+    {
+      "price": 57310.0,
+      "airline": "J2",
+      "departure_date": "2027-01-01",
+      "link": "",
+      "duration_hrs": 32.0,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:22.249262"
     }
   ],
   "BOM-SIN#TP-RT": [
-    {
-      "price": 31059.0,
-      "airline": "AI",
-      "departure_date": "2027-01-21",
-      "link": "",
-      "duration_hrs": 24.2,
-      "stops": 0,
-      "checked_at": "2026-12-15T20:01:16.841958"
-    },
     {
       "price": 31059.0,
       "airline": "AI",
@@ -46189,6 +46198,15 @@
       "duration_hrs": 11.6,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:25.313187"
+    },
+    {
+      "price": 37798.0,
+      "airline": "6E",
+      "departure_date": "2027-01-02",
+      "link": "",
+      "duration_hrs": 11.6,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:26.325258"
     }
   ],
   "BOM-SFO#TP-RT": [
@@ -47995,15 +48013,6 @@
   ],
   "BOM-SGN#TP-RT": [
     {
-      "price": 36616.0,
-      "airline": "VJ",
-      "departure_date": "2027-01-14",
-      "link": "",
-      "duration_hrs": 23.2,
-      "stops": 0,
-      "checked_at": "2026-11-24T03:01:41.892081"
-    },
-    {
       "price": 31244.0,
       "airline": "VJ",
       "departure_date": "2027-01-13",
@@ -49694,18 +49703,18 @@
       "duration_hrs": 22.6,
       "stops": 0,
       "checked_at": "2026-12-23T23:01:38.126398"
+    },
+    {
+      "price": 30682.0,
+      "airline": "VJ",
+      "departure_date": "2027-01-24",
+      "link": "",
+      "duration_hrs": 22.6,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:26.413906"
     }
   ],
   "BOM-MNL#TP-RT": [
-    {
-      "price": 41633.0,
-      "airline": "VN",
-      "departure_date": "2026-12-12",
-      "link": "",
-      "duration_hrs": 33.7,
-      "stops": 0,
-      "checked_at": "2026-11-26T22:01:40.692032"
-    },
     {
       "price": 41633.0,
       "airline": "VN",
@@ -51496,18 +51505,18 @@
       "duration_hrs": 14.2,
       "stops": 0,
       "checked_at": "2026-12-24T04:01:26.085847"
+    },
+    {
+      "price": 33497.0,
+      "airline": "PR",
+      "departure_date": "2027-01-08",
+      "link": "",
+      "duration_hrs": 14.2,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:26.779517"
     }
   ],
   "BOM-BKK#TP-RT": [
-    {
-      "price": 40322.0,
-      "airline": "6E",
-      "departure_date": "2026-12-25",
-      "link": "",
-      "duration_hrs": 9.2,
-      "stops": 0,
-      "checked_at": "2026-12-15T21:01:12.550974"
-    },
     {
       "price": 40321.0,
       "airline": "6E",
@@ -53298,6 +53307,15 @@
       "duration_hrs": 9.2,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:25.166626"
+    },
+    {
+      "price": 41204.0,
+      "airline": "6E",
+      "departure_date": "2026-12-25",
+      "link": "",
+      "duration_hrs": 9.2,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:26.222248"
     }
   ],
   "BOM-HKG#TP-RT": [
@@ -56912,15 +56930,6 @@
       "link": "",
       "duration_hrs": 30.8,
       "stops": 0,
-      "checked_at": "2026-12-14T04:12:57.681564"
-    },
-    {
-      "price": 37503.0,
-      "airline": "AI",
-      "departure_date": "2026-12-18",
-      "link": "",
-      "duration_hrs": 30.8,
-      "stops": 0,
       "checked_at": "2026-12-14T05:01:36.252153"
     },
     {
@@ -58704,6 +58713,15 @@
       "duration_hrs": 17.5,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:24.751229"
+    },
+    {
+      "price": 38926.0,
+      "airline": "OD",
+      "departure_date": "2026-12-25",
+      "link": "",
+      "duration_hrs": 17.5,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:26.507477"
     }
   ],
   "BOM-YYZ#TP-RT": [
@@ -64237,15 +64255,6 @@
       "link": "",
       "duration_hrs": 45.0,
       "stops": 0,
-      "checked_at": "2026-11-30T07:01:35.015932"
-    },
-    {
-      "price": 107132.0,
-      "airline": "IX",
-      "departure_date": "2026-11-30",
-      "link": "",
-      "duration_hrs": 45.0,
-      "stops": 0,
       "checked_at": "2026-11-30T07:06:28.438176"
     },
     {
@@ -66029,18 +66038,18 @@
       "duration_hrs": 57.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:19.930156"
+    },
+    {
+      "price": 46921.0,
+      "airline": "IX",
+      "departure_date": "2027-02-09",
+      "link": "",
+      "duration_hrs": 57.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.838451"
     }
   ],
   "BOM-AMS#TP-RT": [
-    {
-      "price": 52323.0,
-      "airline": "AI",
-      "departure_date": "2027-02-02",
-      "link": "",
-      "duration_hrs": 36.5,
-      "stops": 0,
-      "checked_at": "2026-11-26T03:01:27.925544"
-    },
     {
       "price": 52323.0,
       "airline": "AI",
@@ -67831,6 +67840,15 @@
       "duration_hrs": 57.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.368185"
+    },
+    {
+      "price": 46921.0,
+      "airline": "IX",
+      "departure_date": "2027-02-09",
+      "link": "",
+      "duration_hrs": 57.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:22.488737"
     }
   ],
   "BOM-LIS": [
@@ -71445,15 +71463,6 @@
       "link": "",
       "duration_hrs": 40.2,
       "stops": 0,
-      "checked_at": "2026-12-17T07:01:09.169367"
-    },
-    {
-      "price": 58271.0,
-      "airline": "G9",
-      "departure_date": "2027-02-01",
-      "link": "",
-      "duration_hrs": 40.2,
-      "stops": 0,
       "checked_at": "2026-12-17T08:01:11.384050"
     },
     {
@@ -73237,18 +73246,18 @@
       "duration_hrs": 27.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.966850"
+    },
+    {
+      "price": 58209.0,
+      "airline": "KU",
+      "departure_date": "2027-01-16",
+      "link": "",
+      "duration_hrs": 27.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:20.965381"
     }
   ],
   "BOM-BCN#TP-RT": [
-    {
-      "price": 58271.0,
-      "airline": "G9",
-      "departure_date": "2027-02-01",
-      "link": "",
-      "duration_hrs": 40.2,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:10.299514"
-    },
     {
       "price": 58271.0,
       "airline": "G9",
@@ -75039,6 +75048,15 @@
       "duration_hrs": 27.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.669696"
+    },
+    {
+      "price": 58209.0,
+      "airline": "KU",
+      "departure_date": "2027-01-16",
+      "link": "",
+      "duration_hrs": 27.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.058598"
     }
   ],
   "BOM-MAD": [
@@ -76851,15 +76869,6 @@
       "link": "",
       "duration_hrs": 41.4,
       "stops": 0,
-      "checked_at": "2026-12-17T07:01:09.385431"
-    },
-    {
-      "price": 56182.0,
-      "airline": "GF",
-      "departure_date": "2027-01-31",
-      "link": "",
-      "duration_hrs": 41.4,
-      "stops": 0,
       "checked_at": "2026-12-17T08:01:11.789115"
     },
     {
@@ -78643,18 +78652,18 @@
       "duration_hrs": 44.9,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.635801"
+    },
+    {
+      "price": 54976.0,
+      "airline": "G9",
+      "departure_date": "2027-01-31",
+      "link": "",
+      "duration_hrs": 44.9,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.617526"
     }
   ],
   "BOM-ZRH": [
-    {
-      "price": 60364.0,
-      "airline": "ET",
-      "departure_date": "2026-12-25",
-      "link": "",
-      "duration_hrs": 49.5,
-      "stops": 0,
-      "checked_at": "2026-12-04T16:42:50.298119"
-    },
     {
       "price": 60364.0,
       "airline": "ET",
@@ -80445,3574 +80454,37 @@
       "duration_hrs": 26.3,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.049853"
+    },
+    {
+      "price": 56345.0,
+      "airline": "AI",
+      "departure_date": "2027-05-07",
+      "link": "",
+      "duration_hrs": 26.3,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:20.181806"
     }
   ],
   "BOM-ATH": [
     {
-      "price": 54043.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
+      "price": 77192.0,
+      "airline": "J2",
+      "departure_date": "2026-12-27",
       "link": "",
-      "duration_hrs": 37.1,
+      "duration_hrs": 53.1,
       "stops": 0,
-      "checked_at": "2026-11-12T06:01:16.889159"
-    },
-    {
-      "price": 53989.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T07:01:21.182345"
-    },
-    {
-      "price": 53922.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T08:01:20.474937"
-    },
-    {
-      "price": 53998.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T09:01:20.222483"
-    },
-    {
-      "price": 54029.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T09:29:24.621244"
-    },
-    {
-      "price": 54029.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T10:01:25.086022"
-    },
-    {
-      "price": 54126.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T11:01:12.435944"
-    },
-    {
-      "price": 54116.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T12:01:22.960289"
-    },
-    {
-      "price": 54132.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T13:01:13.468518"
-    },
-    {
-      "price": 54122.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T14:01:17.452229"
-    },
-    {
-      "price": 54161.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T15:01:32.475226"
-    },
-    {
-      "price": 54196.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T16:01:16.208594"
-    },
-    {
-      "price": 54187.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T17:01:21.413256"
-    },
-    {
-      "price": 54178.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T17:59:07.681369"
-    },
-    {
-      "price": 54178.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T18:01:12.876454"
-    },
-    {
-      "price": 54173.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T19:01:21.960867"
-    },
-    {
-      "price": 54162.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T20:01:08.519184"
-    },
-    {
-      "price": 54190.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T21:01:15.033071"
-    },
-    {
-      "price": 54195.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T22:01:06.190681"
-    },
-    {
-      "price": 54190.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T23:01:11.276325"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T23:29:32.261109"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T00:01:22.407167"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T01:01:08.318075"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T02:01:06.018236"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T03:01:09.531011"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T04:01:11.142436"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T05:01:14.909425"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T05:47:07.865669"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T06:01:11.578708"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T07:01:13.608516"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T08:01:16.293424"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T09:01:27.155588"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T10:01:12.429667"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T11:01:09.793274"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T12:01:34.182186"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T13:01:10.384240"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T14:01:24.697259"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T14:13:42.177203"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T15:01:29.041231"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T16:01:16.905671"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T17:01:31.009331"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T18:01:17.141718"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T19:01:18.541197"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T20:01:16.542842"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T21:01:28.395174"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T21:16:16.614320"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T22:01:24.737655"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T23:01:15.654963"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T00:01:14.085144"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T01:01:06.958939"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T02:01:06.867859"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T02:03:07.797615"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T03:01:25.320163"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T04:01:06.570169"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T05:01:18.527643"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T06:01:25.649203"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T07:01:10.051321"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T08:01:11.705011"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T09:01:15.359915"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T09:55:42.458634"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T10:01:06.583730"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T11:01:19.490324"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T12:01:22.371136"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T13:01:23.826439"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T14:01:13.690314"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T15:01:13.437616"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T16:01:17.364340"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T16:27:28.607039"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T17:01:20.840953"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T18:01:14.669805"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T19:01:19.038007"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T20:01:14.604000"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T21:01:09.297774"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T21:11:03.339630"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T22:01:10.422942"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T23:01:15.594840"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T00:01:18.437342"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T01:01:11.696254"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T01:35:10.200344"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T02:01:08.792720"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T03:01:18.417397"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T04:01:08.207546"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T05:01:11.675599"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T06:01:31.808216"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T07:01:19.648631"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T08:01:29.790071"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T08:57:14.314618"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T09:01:08.045443"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T10:01:20.239371"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T11:01:18.550904"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T12:01:27.682771"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T13:01:28.558802"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T14:01:10.150293"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T15:01:17.210780"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T16:01:19.180463"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T16:13:43.322118"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T17:01:17.362147"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T18:01:26.227736"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T19:01:13.771164"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T20:01:23.871349"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T21:01:19.319626"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T21:31:17.394743"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T22:01:13.021216"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T23:01:16.751633"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T00:01:14.809868"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T01:01:11.587870"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T01:39:16.039893"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T02:01:12.131703"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T03:01:18.574930"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T04:01:13.457197"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T05:01:30.795034"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T06:01:35.743524"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T07:01:20.779767"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T08:01:27.104063"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T09:01:33.176451"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T09:11:49.142113"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T10:01:17.768607"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T11:01:19.730777"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T12:01:31.172488"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T13:01:24.574894"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T14:01:17.377841"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T15:01:25.626307"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T16:01:29.923413"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T17:01:25.543360"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T18:01:35.454876"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T19:01:18.394639"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T20:01:13.318824"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T20:05:28.944819"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T21:01:19.024997"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T22:01:16.986801"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T23:01:15.999578"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T00:01:23.619931"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T01:01:13.701813"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T02:01:13.452251"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T03:01:40.194471"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T03:30:19.739761"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T04:01:19.172615"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T05:01:21.653344"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T06:01:53.102375"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T07:01:22.527023"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T08:01:25.650907"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T09:01:29.957690"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T10:01:17.418021"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T11:01:15.827719"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T12:01:27.943806"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T12:53:22.737771"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T13:01:20.298863"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T14:01:25.030398"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T15:01:38.285777"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T16:01:23.388670"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T17:01:19.664507"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T18:01:25.848690"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T19:01:20.263543"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T20:01:21.864920"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T21:01:14.276954"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T21:34:56.420125"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T22:01:14.000246"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T23:01:28.141382"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T00:01:21.129385"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T01:01:09.628321"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T02:01:17.539767"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T03:01:14.227284"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T03:25:23.385584"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T04:01:12.501811"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T05:01:21.625246"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T06:01:24.032199"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T07:01:27.812880"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T08:01:30.747881"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T09:02:18.781943"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T10:01:21.398395"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T11:01:18.938152"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T12:01:39.436831"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T12:46:37.664962"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T13:01:16.769243"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T14:01:21.948786"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T15:01:23.082739"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T16:01:20.422767"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T17:01:20.953044"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T18:01:20.525499"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T19:01:16.790498"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T20:01:22.358039"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T21:01:15.737662"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T21:11:00.147782"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T22:01:12.241223"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T23:01:23.725148"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T00:01:20.046178"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T01:01:12.880689"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T02:01:32.463266"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T02:59:05.847665"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T03:01:09.169935"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T04:01:26.449662"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T05:01:20.469726"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T06:01:35.811512"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T07:01:22.110825"
-    },
-    {
-      "price": 56988.0,
-      "airline": "G9",
-      "departure_date": "2026-12-08",
-      "link": "",
-      "duration_hrs": 52.2,
-      "stops": 0,
-      "checked_at": "2026-11-19T08:01:22.608920"
-    },
-    {
-      "price": 56988.0,
-      "airline": "G9",
-      "departure_date": "2026-12-08",
-      "link": "",
-      "duration_hrs": 52.2,
-      "stops": 0,
-      "checked_at": "2026-11-19T09:01:27.228069"
-    },
-    {
-      "price": 56988.0,
-      "airline": "G9",
-      "departure_date": "2026-12-08",
-      "link": "",
-      "duration_hrs": 52.2,
-      "stops": 0,
-      "checked_at": "2026-11-19T10:01:27.197973"
-    },
-    {
-      "price": 56988.0,
-      "airline": "G9",
-      "departure_date": "2026-12-08",
-      "link": "",
-      "duration_hrs": 52.2,
-      "stops": 0,
-      "checked_at": "2026-11-19T11:01:36.017519"
+      "checked_at": "2026-12-24T10:01:22.169215"
     }
   ],
   "BOM-ATH#TP-RT": [
     {
-      "price": 54043.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
+      "price": 46063.0,
+      "airline": "RJ",
+      "departure_date": "2027-06-01",
       "link": "",
-      "duration_hrs": 37.1,
+      "duration_hrs": 25.5,
       "stops": 0,
-      "checked_at": "2026-11-12T06:01:16.954313"
-    },
-    {
-      "price": 53989.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T07:01:21.269911"
-    },
-    {
-      "price": 53922.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T08:01:21.066175"
-    },
-    {
-      "price": 53998.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T09:01:20.286055"
-    },
-    {
-      "price": 54029.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T09:29:25.218198"
-    },
-    {
-      "price": 54029.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T10:01:25.203202"
-    },
-    {
-      "price": 54126.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T11:01:12.639343"
-    },
-    {
-      "price": 54116.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T12:01:23.054090"
-    },
-    {
-      "price": 54132.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T13:01:13.579037"
-    },
-    {
-      "price": 54122.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T14:01:17.590834"
-    },
-    {
-      "price": 54161.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T15:01:33.254557"
-    },
-    {
-      "price": 54196.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T16:01:16.704802"
-    },
-    {
-      "price": 54187.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T17:01:21.717903"
-    },
-    {
-      "price": 54178.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T17:59:08.256106"
-    },
-    {
-      "price": 54178.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T18:01:13.642340"
-    },
-    {
-      "price": 54173.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T19:01:22.816435"
-    },
-    {
-      "price": 54162.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T20:01:08.921082"
-    },
-    {
-      "price": 54190.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T21:01:15.454275"
-    },
-    {
-      "price": 54195.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T22:01:06.590446"
-    },
-    {
-      "price": 54190.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T23:01:11.779441"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-12T23:29:33.050282"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T00:01:22.494787"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T01:01:08.633453"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T02:01:06.275513"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T03:01:09.890804"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T04:01:11.252260"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T05:01:15.053051"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T05:47:08.727182"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T06:01:12.362395"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T07:01:14.153936"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T08:01:16.379385"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T09:01:27.271798"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T10:01:12.496964"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T11:01:10.741580"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T12:01:34.280170"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T13:01:11.285856"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T14:01:25.275586"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T14:13:43.019497"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T15:01:29.563482"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T16:01:17.008811"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T17:01:31.090378"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T18:01:17.454716"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T19:01:18.642368"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T20:01:17.077716"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T21:01:28.624039"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T21:16:17.264516"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T22:01:25.199741"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-13T23:01:15.747001"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T00:01:14.405643"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T01:01:07.514930"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T02:01:07.395344"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T02:03:08.728100"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T03:01:25.420226"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T04:01:06.648045"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T05:01:18.640752"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T06:01:25.716825"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T07:01:10.131064"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T08:01:11.762404"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T09:01:15.719763"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T09:55:43.317850"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T10:01:07.581766"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T11:01:19.691959"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T12:01:22.476161"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T13:01:23.915247"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T14:01:14.114517"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T15:01:13.764567"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T16:01:17.475274"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T16:27:29.515407"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T17:01:20.941180"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T18:01:14.776212"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T19:01:19.130036"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T20:01:14.785795"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T21:01:09.731379"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T21:11:04.259559"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T22:01:11.286167"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-14T23:01:16.449807"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T00:01:18.548463"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T01:01:12.661974"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T01:35:11.376414"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T02:01:09.765541"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T03:01:19.485059"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T04:01:08.876061"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T05:01:11.995661"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T06:01:31.881163"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T07:01:19.758736"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T08:01:29.869621"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T08:57:15.627792"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T09:01:09.312138"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T10:01:20.403349"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T11:01:18.673766"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T12:01:27.746478"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T13:01:28.650742"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T14:01:11.139243"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T15:01:17.301837"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T16:01:19.346134"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T16:13:44.133135"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T17:01:17.478521"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T18:01:26.309854"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T19:01:13.921900"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T20:01:23.956092"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T21:01:19.671527"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T21:31:18.339769"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T22:01:13.787438"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-15T23:01:17.189484"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T00:01:14.916335"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T01:01:12.399201"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T01:39:16.927730"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T02:01:13.157009"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T03:01:18.642622"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T04:01:14.054131"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T05:01:30.922006"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T06:01:35.948443"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T07:01:20.862998"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T08:01:27.189985"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T09:01:33.232774"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T09:11:49.998884"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T10:01:18.103467"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T11:01:19.795604"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T12:01:31.260632"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T13:01:24.660296"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T14:01:18.019369"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T15:01:26.418353"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T16:01:30.015831"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T17:01:25.672966"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T18:01:35.567046"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T19:01:18.519674"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T20:01:13.499328"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T20:05:30.059531"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T21:01:19.520736"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T22:01:17.091905"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-16T23:01:16.622459"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T00:01:23.699179"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T01:01:13.805660"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T02:01:14.161659"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T03:01:40.308696"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T03:30:20.393486"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T04:01:19.241519"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T05:01:21.880965"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T06:01:53.186789"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T07:01:22.627130"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T08:01:25.740344"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T09:01:30.319680"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T10:01:18.207406"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T11:01:16.392908"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T12:01:28.212112"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T12:53:23.319358"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T13:01:20.397823"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T14:01:25.444501"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T15:01:38.789745"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T16:01:23.875737"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T17:01:19.779237"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T18:01:25.934298"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T19:01:20.828530"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T20:01:21.979679"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T21:01:14.884656"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T21:34:57.051399"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T22:01:14.823069"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-17T23:01:29.236507"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T00:01:21.698882"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T01:01:10.134128"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T02:01:18.567326"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T03:01:14.784617"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T03:25:24.161480"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T04:01:13.388902"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T05:01:21.726809"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T06:01:24.241716"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T07:01:27.881753"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T08:01:31.024724"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T09:02:18.853082"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T10:01:22.234210"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T11:01:19.002037"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T12:01:39.523157"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T12:46:38.325988"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T13:01:17.876446"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T14:01:22.020075"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T15:01:23.208580"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T16:01:20.685560"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T17:01:21.134554"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T18:01:20.750737"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T19:01:17.758800"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T20:01:22.573381"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T21:01:16.827909"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T21:11:00.929148"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T22:01:12.821102"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-18T23:01:24.474784"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T00:01:20.453235"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T01:01:13.449555"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T02:01:33.148972"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T02:59:06.931618"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T03:01:10.219446"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T04:01:27.397418"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T05:01:20.557514"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T06:01:35.891760"
-    },
-    {
-      "price": 54180.0,
-      "airline": "G9",
-      "departure_date": "2026-12-01",
-      "link": "",
-      "duration_hrs": 37.1,
-      "stops": 0,
-      "checked_at": "2026-11-19T07:01:22.191502"
-    },
-    {
-      "price": 56988.0,
-      "airline": "G9",
-      "departure_date": "2026-12-08",
-      "link": "",
-      "duration_hrs": 52.2,
-      "stops": 0,
-      "checked_at": "2026-11-19T08:01:22.734788"
-    },
-    {
-      "price": 56988.0,
-      "airline": "G9",
-      "departure_date": "2026-12-08",
-      "link": "",
-      "duration_hrs": 52.2,
-      "stops": 0,
-      "checked_at": "2026-11-19T09:01:27.286742"
-    },
-    {
-      "price": 56988.0,
-      "airline": "G9",
-      "departure_date": "2026-12-08",
-      "link": "",
-      "duration_hrs": 52.2,
-      "stops": 0,
-      "checked_at": "2026-11-19T10:01:27.295698"
-    },
-    {
-      "price": 56988.0,
-      "airline": "G9",
-      "departure_date": "2026-12-08",
-      "link": "",
-      "duration_hrs": 52.2,
-      "stops": 0,
-      "checked_at": "2026-11-19T11:01:36.084377"
+      "checked_at": "2026-12-24T10:01:22.723246"
     }
   ],
   "BOM-BOS": [
@@ -92925,15 +89397,6 @@
       "link": "",
       "duration_hrs": 57.6,
       "stops": 0,
-      "checked_at": "2026-12-17T07:01:10.563182"
-    },
-    {
-      "price": 52457.0,
-      "airline": "G9",
-      "departure_date": "2027-02-01",
-      "link": "",
-      "duration_hrs": 57.6,
-      "stops": 0,
       "checked_at": "2026-12-17T08:01:12.345081"
     },
     {
@@ -94717,6 +91180,15 @@
       "duration_hrs": 56.8,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:21.426841"
+    },
+    {
+      "price": 85445.0,
+      "airline": "GF",
+      "departure_date": "2027-01-01",
+      "link": "",
+      "duration_hrs": 56.8,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:22.000835"
     }
   ],
   "COK-KUL": [
@@ -102234,15 +98706,6 @@
       "link": "",
       "duration_hrs": 40.9,
       "stops": 0,
-      "checked_at": "2026-12-17T07:01:08.769372"
-    },
-    {
-      "price": 60547.0,
-      "airline": "QP",
-      "departure_date": "2027-05-01",
-      "link": "",
-      "duration_hrs": 40.9,
-      "stops": 0,
       "checked_at": "2026-12-17T08:01:11.208942"
     },
     {
@@ -104026,6 +100489,15 @@
       "duration_hrs": 47.1,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:19.825828"
+    },
+    {
+      "price": 40035.0,
+      "airline": "KU",
+      "departure_date": "2027-02-22",
+      "link": "",
+      "duration_hrs": 47.1,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.462925"
     }
   ],
   "BLR-HKT#TP-RT": [
@@ -104481,15 +100953,6 @@
     }
   ],
   "BOM-VIE#TP-RT": [
-    {
-      "price": 60547.0,
-      "airline": "QP",
-      "departure_date": "2027-05-01",
-      "link": "",
-      "duration_hrs": 40.9,
-      "stops": 0,
-      "checked_at": "2026-12-17T07:01:09.876854"
-    },
     {
       "price": 60547.0,
       "airline": "QP",
@@ -106280,6 +102743,15 @@
       "duration_hrs": 47.1,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.165500"
+    },
+    {
+      "price": 40035.0,
+      "airline": "KU",
+      "departure_date": "2027-02-22",
+      "link": "",
+      "duration_hrs": 47.1,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:21.927315"
     }
   ],
   "BOM-TPE": [
@@ -113026,15 +109498,6 @@
       "link": "",
       "duration_hrs": 49.5,
       "stops": 0,
-      "checked_at": "2026-12-04T16:42:51.119226"
-    },
-    {
-      "price": 60364.0,
-      "airline": "ET",
-      "departure_date": "2026-12-25",
-      "link": "",
-      "duration_hrs": 49.5,
-      "stops": 0,
       "checked_at": "2026-12-04T17:01:26.664130"
     },
     {
@@ -114818,6 +111281,15 @@
       "duration_hrs": 26.3,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:20.534658"
+    },
+    {
+      "price": 56345.0,
+      "airline": "AI",
+      "departure_date": "2027-05-07",
+      "link": "",
+      "duration_hrs": 26.3,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:20.283387"
     }
   ],
   "BOM-PEK#TP-RT": [
@@ -121974,6 +118446,15 @@
       "duration_hrs": 62.0,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:23.968571"
+    },
+    {
+      "price": 141581.0,
+      "airline": "6E",
+      "departure_date": "2026-12-27",
+      "link": "",
+      "duration_hrs": 62.0,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:24.835598"
     }
   ],
   "BOM-YVR#TP-RT": [
@@ -123263,6 +119744,15 @@
       "duration_hrs": 58.7,
       "stops": 0,
       "checked_at": "2026-12-24T09:01:24.108034"
+    },
+    {
+      "price": 145033.0,
+      "airline": "BA",
+      "departure_date": "2026-12-26",
+      "link": "",
+      "duration_hrs": 58.7,
+      "stops": 0,
+      "checked_at": "2026-12-24T10:01:24.935993"
     }
   ],
   "DEL-MIA#TP-RT": [
