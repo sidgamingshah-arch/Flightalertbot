@@ -1913,15 +1913,6 @@
       "link": "",
       "duration_hrs": 39.8,
       "stops": 0,
-      "checked_at": "2026-12-24T06:01:22.305245"
-    },
-    {
-      "price": 69172.0,
-      "airline": "J2",
-      "departure_date": "2026-12-31",
-      "link": "",
-      "duration_hrs": 39.8,
-      "stops": 0,
       "checked_at": "2026-12-24T07:01:24.849336"
     },
     {
@@ -3705,18 +3696,18 @@
       "duration_hrs": 42.9,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:13.668194"
+    },
+    {
+      "price": 86577.0,
+      "airline": "QP",
+      "departure_date": "2027-01-02",
+      "link": "",
+      "duration_hrs": 42.9,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:14.893301"
     }
   ],
   "BOM-CDG": [
-    {
-      "price": 72234.0,
-      "airline": "AI",
-      "departure_date": "2027-01-06",
-      "link": "",
-      "duration_hrs": 35.8,
-      "stops": 0,
-      "checked_at": "2026-12-24T06:01:20.171212"
-    },
     {
       "price": 72234.0,
       "airline": "AI",
@@ -5507,18 +5498,18 @@
       "duration_hrs": 27.8,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:13.466168"
+    },
+    {
+      "price": 40355.0,
+      "airline": "KU",
+      "departure_date": "2027-03-01",
+      "link": "",
+      "duration_hrs": 27.8,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:14.586598"
     }
   ],
   "BOM-IST": [
-    {
-      "price": 36637.0,
-      "airline": "KU",
-      "departure_date": "2027-01-28",
-      "link": "",
-      "duration_hrs": 40.9,
-      "stops": 0,
-      "checked_at": "2026-12-24T06:01:24.112575"
-    },
     {
       "price": 36637.0,
       "airline": "KU",
@@ -7309,18 +7300,18 @@
       "duration_hrs": 25.1,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:13.572476"
+    },
+    {
+      "price": 94791.0,
+      "airline": "6E",
+      "departure_date": "2026-12-31",
+      "link": "",
+      "duration_hrs": 25.1,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:14.324168"
     }
   ],
   "BOM-SIN": [
-    {
-      "price": 31163.0,
-      "airline": "AI",
-      "departure_date": "2027-01-23",
-      "link": "",
-      "duration_hrs": 25.8,
-      "stops": 0,
-      "checked_at": "2026-12-23T05:01:31.168835"
-    },
     {
       "price": 31163.0,
       "airline": "AI",
@@ -9111,6 +9102,15 @@
       "duration_hrs": 11.6,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.932948"
+    },
+    {
+      "price": 26293.0,
+      "airline": "6E",
+      "departure_date": "2027-01-13",
+      "link": "",
+      "duration_hrs": 11.6,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.645019"
     }
   ],
   "BOM-YYZ": [
@@ -16329,15 +16329,6 @@
       "link": "",
       "duration_hrs": 9.7,
       "stops": 0,
-      "checked_at": "2026-12-23T10:01:31.295068"
-    },
-    {
-      "price": 37405.0,
-      "airline": "AI",
-      "departure_date": "2026-12-27",
-      "link": "",
-      "duration_hrs": 9.7,
-      "stops": 0,
       "checked_at": "2026-12-23T11:01:29.390477"
     },
     {
@@ -18121,6 +18112,15 @@
       "duration_hrs": 9.1,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.833897"
+    },
+    {
+      "price": 25825.0,
+      "airline": "VZ",
+      "departure_date": "2027-01-29",
+      "link": "",
+      "duration_hrs": 9.1,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:16.089852"
     }
   ],
   "BOM-HKT": [
@@ -22740,15 +22740,6 @@
   ],
   "BOM-FRA": [
     {
-      "price": 54435.0,
-      "airline": "G9",
-      "departure_date": "2027-03-16",
-      "link": "",
-      "duration_hrs": 39.1,
-      "stops": 0,
-      "checked_at": "2026-12-24T06:01:23.997373"
-    },
-    {
       "price": 46004.0,
       "airline": "RJ",
       "departure_date": "2027-02-09",
@@ -24538,6 +24529,15 @@
       "duration_hrs": 39.1,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:13.251696"
+    },
+    {
+      "price": 54840.0,
+      "airline": "G9",
+      "departure_date": "2027-03-16",
+      "link": "",
+      "duration_hrs": 39.1,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:14.791170"
     }
   ],
   "BOM-JFK": [
@@ -28062,15 +28062,6 @@
       "link": "",
       "duration_hrs": 70.7,
       "stops": 0,
-      "checked_at": "2026-12-11T17:01:17.688704"
-    },
-    {
-      "price": 90546.0,
-      "airline": "AA",
-      "departure_date": "2026-12-26",
-      "link": "",
-      "duration_hrs": 70.7,
-      "stops": 0,
       "checked_at": "2026-12-11T18:01:17.167086"
     },
     {
@@ -29854,18 +29845,18 @@
       "duration_hrs": 65.5,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.711151"
+    },
+    {
+      "price": 78012.0,
+      "airline": "VN",
+      "departure_date": "2027-05-05",
+      "link": "",
+      "duration_hrs": 65.5,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.759643"
     }
   ],
   "BOM-KUL": [
-    {
-      "price": 38926.0,
-      "airline": "OD",
-      "departure_date": "2026-12-25",
-      "link": "",
-      "duration_hrs": 17.5,
-      "stops": 0,
-      "checked_at": "2026-12-23T06:01:45.330256"
-    },
     {
       "price": 38926.0,
       "airline": "OD",
@@ -31656,18 +31647,18 @@
       "duration_hrs": 14.9,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:15.111532"
+    },
+    {
+      "price": 31825.0,
+      "airline": "OD",
+      "departure_date": "2026-12-31",
+      "link": "",
+      "duration_hrs": 14.9,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:16.270851"
     }
   ],
   "BOM-HKG": [
-    {
-      "price": 38827.0,
-      "airline": "AI",
-      "departure_date": "2027-01-20",
-      "link": "",
-      "duration_hrs": 24.0,
-      "stops": 0,
-      "checked_at": "2026-12-20T08:01:39.714358"
-    },
     {
       "price": 38827.0,
       "airline": "AI",
@@ -33458,6 +33449,15 @@
       "duration_hrs": 24.2,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:15.243172"
+    },
+    {
+      "price": 34306.0,
+      "airline": "6E",
+      "departure_date": "2027-01-15",
+      "link": "",
+      "duration_hrs": 24.2,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:16.397996"
     }
   ],
   "MAA-CMB": [
@@ -39576,15 +39576,6 @@
       "link": "",
       "duration_hrs": 43.5,
       "stops": 0,
-      "checked_at": "2026-12-24T06:01:22.401205"
-    },
-    {
-      "price": 84780.0,
-      "airline": "QP",
-      "departure_date": "2027-01-03",
-      "link": "",
-      "duration_hrs": 43.5,
-      "stops": 0,
       "checked_at": "2026-12-24T07:01:24.964752"
     },
     {
@@ -41368,18 +41359,18 @@
       "duration_hrs": 42.9,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.268375"
+    },
+    {
+      "price": 86577.0,
+      "airline": "QP",
+      "departure_date": "2027-01-02",
+      "link": "",
+      "duration_hrs": 42.9,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.860212"
     }
   ],
   "BOM-CDG#TP-RT": [
-    {
-      "price": 72234.0,
-      "airline": "AI",
-      "departure_date": "2027-01-06",
-      "link": "",
-      "duration_hrs": 35.8,
-      "stops": 0,
-      "checked_at": "2026-12-24T06:01:20.271824"
-    },
     {
       "price": 72234.0,
       "airline": "AI",
@@ -43170,18 +43161,18 @@
       "duration_hrs": 27.8,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.084615"
+    },
+    {
+      "price": 40355.0,
+      "airline": "KU",
+      "departure_date": "2027-03-01",
+      "link": "",
+      "duration_hrs": 27.8,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.325796"
     }
   ],
   "BOM-IST#TP-RT": [
-    {
-      "price": 57310.0,
-      "airline": "J2",
-      "departure_date": "2027-01-01",
-      "link": "",
-      "duration_hrs": 32.0,
-      "stops": 0,
-      "checked_at": "2026-12-24T06:01:24.567142"
-    },
     {
       "price": 57310.0,
       "airline": "J2",
@@ -44972,18 +44963,18 @@
       "duration_hrs": 47.6,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.173506"
+    },
+    {
+      "price": 44028.0,
+      "airline": "J2",
+      "departure_date": "2027-01-01",
+      "link": "",
+      "duration_hrs": 47.6,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.203957"
     }
   ],
   "BOM-SIN#TP-RT": [
-    {
-      "price": 37798.0,
-      "airline": "6E",
-      "departure_date": "2027-01-02",
-      "link": "",
-      "duration_hrs": 11.6,
-      "stops": 0,
-      "checked_at": "2026-12-22T09:01:19.741028"
-    },
     {
       "price": 37798.0,
       "airline": "6E",
@@ -46774,18 +46765,18 @@
       "duration_hrs": 11.6,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:15.926130"
+    },
+    {
+      "price": 26293.0,
+      "airline": "6E",
+      "departure_date": "2027-01-13",
+      "link": "",
+      "duration_hrs": 11.6,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:16.750829"
     }
   ],
   "BOM-SFO#TP-RT": [
-    {
-      "price": 78102.0,
-      "airline": "VN",
-      "departure_date": "2027-05-05",
-      "link": "",
-      "duration_hrs": 60.8,
-      "stops": 0,
-      "checked_at": "2026-12-01T10:01:17.352182"
-    },
     {
       "price": 78102.0,
       "airline": "VN",
@@ -48135,6 +48126,15 @@
       "duration_hrs": 65.5,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:15.699989"
+    },
+    {
+      "price": 78012.0,
+      "airline": "VN",
+      "departure_date": "2027-05-05",
+      "link": "",
+      "duration_hrs": 65.5,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:16.900912"
     }
   ],
   "BOM-SGN#TP-RT": [
@@ -51749,15 +51749,6 @@
       "link": "",
       "duration_hrs": 9.2,
       "stops": 0,
-      "checked_at": "2026-12-22T05:01:17.169158"
-    },
-    {
-      "price": 40333.0,
-      "airline": "6E",
-      "departure_date": "2026-12-25",
-      "link": "",
-      "duration_hrs": 9.2,
-      "stops": 0,
       "checked_at": "2026-12-22T06:01:40.330170"
     },
     {
@@ -53541,6 +53532,15 @@
       "duration_hrs": 9.1,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:15.820429"
+    },
+    {
+      "price": 28415.0,
+      "airline": "6E",
+      "departure_date": "2027-01-06",
+      "link": "",
+      "duration_hrs": 9.1,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:17.123480"
     }
   ],
   "BOM-HKG#TP-RT": [
@@ -71562,15 +71562,6 @@
       "link": "",
       "duration_hrs": 27.8,
       "stops": 0,
-      "checked_at": "2026-12-24T06:01:23.058938"
-    },
-    {
-      "price": 58209.0,
-      "airline": "KU",
-      "departure_date": "2027-01-16",
-      "link": "",
-      "duration_hrs": 27.8,
-      "stops": 0,
       "checked_at": "2026-12-24T07:01:23.334072"
     },
     {
@@ -73354,18 +73345,18 @@
       "duration_hrs": 59.0,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:13.365289"
+    },
+    {
+      "price": 62362.0,
+      "airline": "EY",
+      "departure_date": "2027-01-20",
+      "link": "",
+      "duration_hrs": 59.0,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:14.685580"
     }
   ],
   "BOM-BCN#TP-RT": [
-    {
-      "price": 58209.0,
-      "airline": "KU",
-      "departure_date": "2027-01-16",
-      "link": "",
-      "duration_hrs": 27.8,
-      "stops": 0,
-      "checked_at": "2026-12-24T06:01:23.152407"
-    },
     {
       "price": 58209.0,
       "airline": "KU",
@@ -75156,6 +75147,15 @@
       "duration_hrs": 59.0,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:13.991458"
+    },
+    {
+      "price": 62362.0,
+      "airline": "EY",
+      "departure_date": "2027-01-20",
+      "link": "",
+      "duration_hrs": 59.0,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.431174"
     }
   ],
   "BOM-MAD": [
@@ -82310,6 +82310,15 @@
       "duration_hrs": 25.5,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:13.768482"
+    },
+    {
+      "price": 46085.0,
+      "airline": "RJ",
+      "departure_date": "2027-06-01",
+      "link": "",
+      "duration_hrs": 25.5,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:14.157150"
     }
   ],
   "BOM-ATH#TP-RT": [
@@ -84049,6 +84058,15 @@
       "duration_hrs": 25.5,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.369454"
+    },
+    {
+      "price": 46085.0,
+      "airline": "RJ",
+      "departure_date": "2027-06-01",
+      "link": "",
+      "duration_hrs": 25.5,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.015583"
     }
   ],
   "BOM-BOS": [
@@ -96692,6 +96710,15 @@
       "duration_hrs": 55.2,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.463941"
+    },
+    {
+      "price": 149492.0,
+      "airline": "6E",
+      "departure_date": "2027-01-05",
+      "link": "",
+      "duration_hrs": 55.2,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.537078"
     }
   ],
   "BOM-LAX#TP-RT": [
@@ -97837,18 +97864,18 @@
       "duration_hrs": 55.2,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:15.427624"
+    },
+    {
+      "price": 149492.0,
+      "airline": "6E",
+      "departure_date": "2027-01-05",
+      "link": "",
+      "duration_hrs": 55.2,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:16.610417"
     }
   ],
   "BOM-MIA": [
-    {
-      "price": 185641.0,
-      "airline": "FZ",
-      "departure_date": "2027-01-01",
-      "link": "",
-      "duration_hrs": 73.1,
-      "stops": 0,
-      "checked_at": "2026-12-07T14:01:16.556159"
-    },
     {
       "price": 185641.0,
       "airline": "FZ",
@@ -99639,18 +99666,18 @@
       "duration_hrs": 46.8,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:14.588150"
+    },
+    {
+      "price": 126813.0,
+      "airline": "EY",
+      "departure_date": "2027-01-07",
+      "link": "",
+      "duration_hrs": 46.8,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:15.965406"
     }
   ],
   "BOM-MIA#TP-RT": [
-    {
-      "price": 185641.0,
-      "airline": "FZ",
-      "departure_date": "2027-01-01",
-      "link": "",
-      "duration_hrs": 73.1,
-      "stops": 0,
-      "checked_at": "2026-12-07T10:01:18.205297"
-    },
     {
       "price": 185641.0,
       "airline": "FZ",
@@ -101441,6 +101468,15 @@
       "duration_hrs": 46.8,
       "stops": 0,
       "checked_at": "2026-12-31T10:01:15.564336"
+    },
+    {
+      "price": 126813.0,
+      "airline": "EY",
+      "departure_date": "2027-01-07",
+      "link": "",
+      "duration_hrs": 46.8,
+      "stops": 0,
+      "checked_at": "2026-12-31T11:01:17.013231"
     }
   ],
   "BOM-VIE": [
